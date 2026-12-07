@@ -1,0 +1,4 @@
+(executables
+ (names part1)
+ (libraries re)
+ (preprocess (pps ppx_deriving.show)))

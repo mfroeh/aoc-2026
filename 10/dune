@@ -1,4 +1,4 @@
 (executables
- (names part1)
+ (names part1 part2)
  (libraries core core_kernel.pairing_heap)
  (preprocess (pps ppx_jane)))

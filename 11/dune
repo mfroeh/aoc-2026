@@ -1,3 +1,4 @@
 (executables
- (names part1)
- (libraries core re2))
+ (names part1 part2)
+ (libraries core re2)
+ (preprocess (pps ppx_jane)))
